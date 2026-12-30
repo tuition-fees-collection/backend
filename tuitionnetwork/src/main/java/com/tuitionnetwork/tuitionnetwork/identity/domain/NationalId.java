@@ -9,5 +9,4 @@ public record NationalId(String value) {
             );
         }
     }
-
 }

@@ -10,10 +10,22 @@ public interface IdentityAccessService {
 
     void requireBankOfficer();
 
+    void requireFeeSearchAccess();
+
     void requireAdmin();
+
+    void requireBackofficeStaff();
 
     void requireInstitutionAccess(UUID institutionId);
 
+    void requireInstitutionOfficer();
+
     void requireStudentAccess(UUID studentId);
+
+    PaymentCaller authorizePaymentCreation(UUID studentId);
+
+    void authorizePaymentAccess(UUID paymentGuardianId);
+
+    void requireCashCollection();
 
 }
